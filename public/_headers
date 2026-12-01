@@ -1,8 +1,2 @@
 /sw.js
   Cache-Control: no-cache
-
-/chapters/catalog.json
-  Cache-Control: no-cache
-
-/chapters/:chapter/pages.json
-  Cache-Control: no-cache
