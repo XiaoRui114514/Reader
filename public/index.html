@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#151311">
+  <title>Ennead · 章节目录</title>
+  <script src="./assets/theme.js"></script>
+  <link rel="stylesheet" href="./assets/styles.css">
+  <script type="module" src="./assets/catalog.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./" aria-label="Ennead 章节目录">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Ennead</span>
+      </a>
+      <button class="button quiet theme-button" type="button" data-theme-toggle>浅色模式</button>
+    </div>
+  </header>
+
+  <main class="container catalog-main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-art" aria-hidden="true">
+        <span class="sun"></span>
+        <span class="horizon horizon-first"></span>
+        <span class="horizon horizon-second"></span>
+      </div>
+      <div class="hero-content">
+        <p class="eyebrow">漫画阅读器</p>
+        <h1 id="hero-title">Ennead</h1>
+        <a class="button accent" id="resume" hidden data-chapter-link></a>
+      </div>
+    </section>
+
+    <section class="catalog" aria-labelledby="catalog-title">
+      <div class="section-header">
+        <div class="section-title">
+          <h2 id="catalog-title">章节目录</h2>
+          <span class="muted summary" id="summary"></span>
+        </div>
+        <button class="button quiet" id="save-library" type="button" hidden>离线保存全部</button>
+      </div>
+      <p class="notice" id="offline-status" role="status" hidden></p>
+      <div class="filters" id="filters" hidden>
+        <label class="search-field">
+          <span class="search-icon" aria-hidden="true"></span>
+          <span class="sr-only">搜索章节</span>
+          <input id="search" type="search" placeholder="搜索章节号或标题" autocomplete="off">
+        </label>
+        <label class="select-field">
+          <span class="sr-only">按阅读状态筛选</span>
+          <select id="status">
+            <option value="all">全部状态</option>
+            <option value="unread">未读</option>
+            <option value="reading">阅读中</option>
+            <option value="read">已读</option>
+          </select>
+        </label>
+        <label class="select-field">
+          <span class="sr-only">跳转到章节</span>
+          <select id="jump">
+            <option value="">跳转到章节</option>
+          </select>
+        </label>
+      </div>
+      <p class="sr-only" id="search-count" role="status"></p>
+      <ul class="chapters" id="chapters" hidden></ul>
+      <div class="empty" id="empty" role="status">
+        <span class="book-icon" aria-hidden="true"></span>
+        <p class="empty-title" id="empty-title">正在加载目录</p>
+        <p class="muted" id="empty-detail"></p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
