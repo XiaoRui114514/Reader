@@ -2,6 +2,8 @@
 
 项目使用 HTML、CSS 和 JavaScript。已提供章节目录和阅读器，初始目录为空。所有站点文件位于 `public/`。
 
+[《Ennead》剧情梗概](STORY.md)
+
 ## 本地预览
 
 在项目根目录运行：
